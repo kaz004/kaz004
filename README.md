@@ -35,43 +35,6 @@
 
 ---
 
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">DevOps Automation Practical</h3>
-      <p>A practical DevOps repository covering version control, CI/CD, containers, Kubernetes manifests, Ansible configuration, and Terraform basics.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Jenkins-Pipeline-111827?style=flat&logo=jenkins&logoColor=D24939" alt="Jenkins pipeline">
-        <img src="https://img.shields.io/badge/Docker-Containerized-111827?style=flat&logo=docker&logoColor=2496ED" alt="Docker containerized">
-        <img src="https://img.shields.io/badge/Kubernetes-Manifests-111827?style=flat&logo=kubernetes&logoColor=326CE5" alt="Kubernetes manifests">
-      </p>
-      <p align="center">
-        <a href="https://github.com/kaz004/DevOps-Automation-Practical-File"><b>Repository</b></a> |
-        <a href="https://github.com/kaz004/DevOps-Automation-Practical-File/blob/main/Jenkinsfile"><b>Pipeline</b></a> |
-        <a href="https://github.com/kaz004/DevOps-Automation-Practical-File/tree/main/k8s"><b>Kubernetes</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">CI/CD Microservices Practical</h3>
-      <p>A microservices-focused repository with Node.js services, Jenkins workflow, Docker setup, Kubernetes manifests, and rollback documentation.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Node.js-Services-111827?style=flat&logo=nodedotjs&logoColor=5FA04E" alt="Node.js services">
-        <img src="https://img.shields.io/badge/CI%2FCD-Jenkins-111827?style=flat&logo=jenkins&logoColor=D24939" alt="CI/CD Jenkins">
-        <img src="https://img.shields.io/badge/Rollback-Documented-111827?style=flat&logo=kubernetes&logoColor=326CE5" alt="Rollback documented">
-      </p>
-      <p align="center">
-        <a href="https://github.com/kaz004/CI-CD-Microservices-Practical-File"><b>Repository</b></a> |
-        <a href="https://github.com/kaz004/CI-CD-Microservices-Practical-File/blob/main/Jenkinsfile"><b>Pipeline</b></a> |
-        <a href="https://github.com/kaz004/CI-CD-Microservices-Practical-File/blob/main/docs/rollback.md"><b>Rollback</b></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Tech Stack
 
 <div align="center">
