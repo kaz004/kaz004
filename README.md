@@ -60,11 +60,14 @@
 
 <div align="center">
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=kaz004&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
+  <img width="96%" src="profile-3d-contrib/profile-green.svg" alt="Contributions over the last year">
+</picture>
 
 <br><br>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=kaz004&theme=transparent&hide_border=true&ring=155eef&fire=f59e0b&currStreakLabel=22c55e" alt="GitHub streak">
+<img height="165" src="assets/streak.svg" alt="GitHub streak">
 
 </div>
 
