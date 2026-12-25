@@ -17,6 +17,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: kaz004
+      - name: Save the streak card
+        run: |
+          url='https://streak-stats.demolab.com?user=kaz004&theme=transparent&hide_border=true&ring=155eef&fire=f59e0b&currStreakLabel=22c55e'
+          if curl -fsS --retry 3 --max-time 60 "$url" -o /tmp/streak.svg && grep -q 'Total Contributions' /tmp/streak.svg; then
+            mv /tmp/streak.svg assets/streak.svg
+          else
+            echo "::warning::Could not update the streak card, keeping the last one"
+          fi
       - name: Commit generated graph
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
