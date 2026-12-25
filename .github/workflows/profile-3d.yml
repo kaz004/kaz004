@@ -25,8 +25,23 @@ jobs:
           else
             echo "::warning::Could not update the streak card, keeping the last one"
           fi
+      - uses: actions/checkout@v4
+        with:
+          repository: Dr-At0mic/README-Templates
+          ref: f625c168925fc2d54d0be1dc874cad645c159a7f
+          path: .templates
+          persist-credentials: false
+      - name: Draw the header and footer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -F login=kaz004 -f query="$(cat scripts/contributions.graphql)" > /tmp/data.json
+          unset GH_TOKEN
+          npx --yes esbuild@0.25.12 scripts/hero.mjs --bundle --platform=node --format=esm --alias:templates=./.templates/src/templates --outfile=/tmp/hero.mjs --log-level=warning
+          node /tmp/hero.mjs /tmp/data.json assets
+          rm -rf .templates
       - name: Commit generated graph
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: Update 3D contribution graph
-          file_pattern: profile-3d-contrib/*.svg assets/streak.svg
+          file_pattern: profile-3d-contrib/*.svg assets/streak.svg assets/singularity-*.svg

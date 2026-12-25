@@ -1,0 +1,6 @@
+query ($login: String!) {
+  user(login: $login) {
+    login name createdAt
+    contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } }
+  }
+}

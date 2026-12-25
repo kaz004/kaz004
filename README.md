@@ -1,60 +1,46 @@
-<div align="center">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
+  <img width="100%" src="assets/singularity-hero-light.svg" alt="Kavyansh Singh, full stack developer. A black hole drawn from a year of GitHub contributions, one particle per day.">
+</picture>
+</p>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:155eef,45:22c55e,100:f59e0b&height=230&section=header&text=Kavyansh%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20DevOps%20Automation&descSize=17&descAlignY=58)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2400&pause=800&color=155EEF&center=true&vCenter=true&width=900&lines=Building+clean+web+applications;Designing+practical+APIs;Learning+DevOps+and+automation;Shipping+projects+with+better+structure)](https://git.io/typing-svg)
-
-<br>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=kaz004&label=Profile%20Views&color=155eef&style=for-the-badge)](https://github.com/kaz004)
-[![Followers](https://img.shields.io/github/followers/kaz004?label=Followers&style=for-the-badge&color=22c55e)](https://github.com/kaz004?tab=followers)
-[![Email](https://img.shields.io/badge/Email-Kavyanshsngh%40gmail.com-f59e0b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kavyanshsngh@gmail.com)
-
-</div>
-
----
+<p align="center">
+<a href="mailto:Kavyanshsngh@gmail.com"><img src="https://img.shields.io/badge/Email-Kavyanshsngh%40gmail.com-1f2937?style=for-the-badge&logo=gmail&logoColor=f59e0b" alt="Email Kavyanshsngh@gmail.com"></a>
+<a href="https://github.com/kaz004?tab=repositories"><img src="https://komarev.com/ghpvc/?username=kaz004&label=Profile%20views&color=f59e0b&style=for-the-badge" alt="Profile views"></a>
+</p>
 
 ## About
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <h3>Developer Profile</h3>
-      <p>I am a BTech CSE FSD student focused on full-stack development, backend APIs, practical automation, and deployable project workflows.</p>
-      <p>I like building projects that are simple to understand, cleanly documented, and structured like real software.</p>
-    </td>
-    <td width="45%" valign="top">
-      <h3>Current Focus</h3>
-      <p><b>Frontend:</b> React, Next.js, Tailwind CSS</p>
-      <p><b>Backend:</b> Node.js, Express, REST APIs, JWT</p>
-      <p><b>DevOps:</b> Git, Docker, Jenkins, Kubernetes</p>
-      <p><b>Core:</b> C++, DSA, clean implementation</p>
-    </td>
-  </tr>
-</table>
+I am a BTech CSE student working on full stack development, backend APIs and DevOps. I like building projects that are simple to understand, cleanly documented and structured like real software.
 
----
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs, JWT
+- **DevOps:** Git, Docker, Jenkins, Kubernetes
+- **Core:** C++, data structures and algorithms
 
-## Tech Stack
+## Projects
 
-<div align="center">
+- **[footnote-rag](https://github.com/kaz004/footnote-rag)**: ask questions across your own documents, with every sentence linked to its source. [Try it](https://kaz004.github.io/footnote-rag/)
+- **[deadletter-agent](https://github.com/kaz004/deadletter-agent)**: webhook automation with retries, human approval and crash recovery. [Try it](https://kaz004.github.io/deadletter-agent/)
+- **[panna](https://github.com/kaz004/panna)**: ask your PDFs in Hindi, English or Hinglish and see the exact page of every answer.
+- **[poof](https://github.com/kaz004/poof)**: teleport, dissolve or blast off out of a video call.
+- **[LEXIPRO](https://github.com/kaz004/LEXIPRO)**: demo legal workspace for clients and lawyers in India. [Try it](https://lexipro.vercel.app)
 
+## Open source
+
+Merged in other people's projects:
+
+- **[DeskcommCRM](https://github.com/melgarafael/DeskcommCRM/pull/7108)**: clicking a filter's name now takes you to that filter.
+- **[academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent/pull/1304)**: fixed the start button's layout on phones.
+
+[See all my pull requests](https://github.com/search?q=author%3Akaz004+is%3Apr+-user%3Akaz004&type=pullrequests)
+
+## Tech stack
+
+<p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,nodejs,express,mongodb,mysql,python,cpp,tailwind,bootstrap,git,github,docker,kubernetes,jenkins,terraform,ansible,linux,bash,postman,vscode,figma&perline=13" alt="Technology icons">
-
-<br><br>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-111827?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
-![Jenkins](https://img.shields.io/badge/Jenkins-111827?style=for-the-badge&logo=jenkins&logoColor=D24939)
-![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248)
-
-</div>
-
----
+</p>
 
 ## Activity
 
@@ -71,21 +57,9 @@
 
 </div>
 
----
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:Kavyanshsngh@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Kavyanshsngh%40gmail.com-155eef?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-<a href="https://github.com/kaz004">
-  <img src="https://img.shields.io/badge/GitHub-kaz004-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<br><br>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:155eef,45:22c55e,100:f59e0b&height=120&section=footer)
-
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-end-dark.svg">
+  <img width="100%" src="assets/singularity-end-light.svg" alt="Thanks for stopping by.">
+</picture>
+</p>
