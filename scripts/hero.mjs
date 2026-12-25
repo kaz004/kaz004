@@ -14,7 +14,7 @@ if (days.length < 300) throw new Error(`Expected a year of days, got ${days.leng
 const profile = {
   login: user.login,
   name: user.name.trim(),
-  headline: 'Full stack developer. I build web apps, browser extensions and AI tools.',
+  headline: 'I build web apps, browser extensions and AI tools.',
   joinedYear: new Date(user.createdAt).getFullYear(),
   followers: 0,
   repos: [],
@@ -22,8 +22,28 @@ const profile = {
   contributions: { total: calendar.totalContributions, days },
 };
 
+// Plain wording in place of the template's space theme.
+function reword(svg, pairs) {
+  for (const [from, to] of pairs) {
+    if (!svg.includes(from)) throw new Error(`Wording not found: ${from}`);
+    svg = svg.replaceAll(from, to);
+  }
+  return svg;
+}
+const years = Math.max(1, new Date().getFullYear() - profile.joinedYear);
+
 for (const theme of ['dark', 'light']) {
-  fs.writeFileSync(path.join(out, `singularity-hero-${theme}.svg`), heroSvg(profile, theme, { missionName: 'Full stack' }));
-  fs.writeFileSync(path.join(out, `singularity-end-${theme}.svg`), transmissionEndSvg(profile, theme, { signoff: 'Thanks for stopping by' }));
+  const hero = reword(heroSvg(profile, theme, { missionName: 'x' }), [
+    ['MISSION LOG  //  X', 'FULL STACK DEVELOPER'],
+    [`T+ ${years} YR  ·  @KAZ004`, 'GITHUB.COM/KAZ004'],
+    ['DAYS IN ORBIT', 'ACTIVE DAYS'],
+    ['LONGEST BURN', 'LONGEST STREAK'],
+  ]);
+  const end = reword(transmissionEndSvg(profile, theme, { signoff: 'Kavyanshsngh@gmail.com' }), [
+    ['END OF TRANSMISSION', 'THANKS FOR VISITING'],
+    ['End of transmission', 'Thanks for visiting'],
+  ]);
+  fs.writeFileSync(path.join(out, `singularity-hero-${theme}.svg`), hero);
+  fs.writeFileSync(path.join(out, `singularity-end-${theme}.svg`), end);
 }
 console.log(`${calendar.totalContributions} contributions over ${days.length} days`);

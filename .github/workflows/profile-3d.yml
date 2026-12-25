@@ -1,4 +1,4 @@
-name: Generate 3D Contribution Graph
+name: Update profile graphics
 
 on:
   schedule:
@@ -40,8 +40,16 @@ jobs:
           npx --yes esbuild@0.25.12 scripts/hero.mjs --bundle --platform=node --format=esm --alias:templates=./.templates/src/templates --outfile=/tmp/hero.mjs --log-level=warning
           node /tmp/hero.mjs /tmp/data.json assets
           rm -rf .templates
+      - name: Draw the contribution snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: kaz004
+          outputs: |
+            assets/snake-dark.svg?color_snake=#f59e0b&color_dots=#161b22,#5c3a0c,#8f5a10,#c97d12,#fbbf24
+            assets/snake-light.svg?color_snake=#1f2937&color_dots=#ebedf0,#fde3b0,#f9c25c,#e8960c,#a85f00
       - name: Commit generated graph
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: Update 3D contribution graph
-          file_pattern: profile-3d-contrib/*.svg assets/streak.svg assets/singularity-*.svg
+          commit_message: Update profile graphics
+          file_pattern: profile-3d-contrib/*.svg assets/streak.svg assets/singularity-*.svg assets/snake-*.svg
