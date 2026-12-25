@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-<a href="mailto:Kavyanshsngh@gmail.com"><img src="https://img.shields.io/badge/Email-Kavyanshsngh%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=f59e0b" alt="Email Kavyanshsngh@gmail.com"></a>
-<a href="https://github.com/kaz004?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20all-1f2937?style=flat-square&logo=github&logoColor=f59e0b" alt="View all projects"></a>
+<a href="mailto:Kavyanshsngh@gmail.com"><img src="https://img.shields.io/badge/Email-Kavyanshsngh%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=3fb950" alt="Email Kavyanshsngh@gmail.com"></a>
+<a href="https://github.com/kaz004?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20all-1f2937?style=flat-square&logo=github&logoColor=3fb950" alt="View all projects"></a>
 <img src="https://komarev.com/ghpvc/?username=kaz004&label=Profile%20views&color=1f2937&style=flat-square" alt="Profile views">
 </p>
 
@@ -15,15 +15,25 @@
 
 I am a BTech Computer Science student and full stack developer. I build web apps, backend APIs and automation, and I contribute fixes to open source projects. I care about software that is simple to understand, well documented and ready to deploy.
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
+</picture>
+</p>
+
 ## Featured projects
 
-| Project | What it does | Built with | |
-|:--|:--|:--|:--|
-| **[footnote-rag](https://github.com/kaz004/footnote-rag)** | Answers questions from your own documents and links every sentence to its source | JavaScript | [Demo](https://kaz004.github.io/footnote-rag/) |
-| **[deadletter-agent](https://github.com/kaz004/deadletter-agent)** | Webhook automation with retries, human approval and crash recovery | JavaScript | [Demo](https://kaz004.github.io/deadletter-agent/) |
-| **[LEXIPRO](https://github.com/kaz004/LEXIPRO)** | Demo legal workspace for clients and lawyers in India | TypeScript | [Demo](https://lexipro.vercel.app) |
-| **[panna](https://github.com/kaz004/panna)** | Answers questions about PDFs in Hindi, English or Hinglish, with the exact page | Python | [Code](https://github.com/kaz004/panna) |
-| **[poof](https://github.com/kaz004/poof)** | Webcam exit effects for video calls in Chrome and Edge | JavaScript | [Code](https://github.com/kaz004/poof) |
+<p align="center">
+<a href="https://github.com/kaz004/footnote-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/footnote-rag-dark.svg"><img width="410" src="assets/cards/footnote-rag-light.svg" alt="footnote-rag: ask questions across your own documents, with every sentence linked to its source"></picture></a>
+<a href="https://github.com/kaz004/deadletter-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/deadletter-agent-dark.svg"><img width="410" src="assets/cards/deadletter-agent-light.svg" alt="deadletter-agent: webhook automation with retries, human approval and crash recovery"></picture></a>
+<a href="https://github.com/kaz004/LEXIPRO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lexipro-dark.svg"><img width="410" src="assets/cards/lexipro-light.svg" alt="LEXIPRO: demo legal workspace for clients and lawyers in India"></picture></a>
+<a href="https://github.com/kaz004/panna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/panna-dark.svg"><img width="410" src="assets/cards/panna-light.svg" alt="panna: ask your PDFs in Hindi, English or Hinglish and see the exact page"></picture></a>
+<a href="https://github.com/kaz004/poof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/poof-dark.svg"><img width="410" src="assets/cards/poof-light.svg" alt="poof: webcam exit effects for video calls in Chrome and Edge"></picture></a>
+<a href="https://github.com/kaz004?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/more-dark.svg"><img width="410" src="assets/cards/more-light.svg" alt="More projects: view all repositories"></picture></a>
+</p>
+
+<p align="center"><b>Live demos:</b> <a href="https://kaz004.github.io/footnote-rag/">footnote-rag</a> · <a href="https://kaz004.github.io/deadletter-agent/">deadletter-agent</a> · <a href="https://lexipro.vercel.app">LEXIPRO</a></p>
 
 ## Open source contributions
 
@@ -47,13 +57,6 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 </table>
 
 ## GitHub activity
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
-</picture>
-</p>
 
 <p align="center"><img src="assets/streak.svg" alt="Total contributions, current streak and longest streak"></p>
 

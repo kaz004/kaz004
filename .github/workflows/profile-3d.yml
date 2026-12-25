@@ -19,7 +19,7 @@ jobs:
           USERNAME: kaz004
       - name: Save the streak card
         run: |
-          url='https://streak-stats.demolab.com?user=kaz004&theme=transparent&hide_border=true&ring=155eef&fire=f59e0b&currStreakLabel=22c55e'
+          url='https://streak-stats.demolab.com?user=kaz004&theme=transparent&hide_border=true&ring=2da44e&fire=8250df&currStreakLabel=2da44e&currStreakNum=2da44e&sideNums=2da44e&sideLabels=8b949e&dates=8b949e&stroke=8b949e'
           if curl -fsS --retry 3 --max-time 60 "$url" -o /tmp/streak.svg && grep -q 'Total Contributions' /tmp/streak.svg; then
             mv /tmp/streak.svg assets/streak.svg
           else
@@ -31,7 +31,7 @@ jobs:
           ref: f625c168925fc2d54d0be1dc874cad645c159a7f
           path: .templates
           persist-credentials: false
-      - name: Draw the header and footer
+      - name: Draw the header, footer and snake
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -39,15 +39,8 @@ jobs:
           unset GH_TOKEN
           npx --yes esbuild@0.25.12 scripts/hero.mjs --bundle --platform=node --format=esm --alias:templates=./.templates/src/templates --outfile=/tmp/hero.mjs --log-level=warning
           node /tmp/hero.mjs /tmp/data.json assets
+          node scripts/snake.mjs /tmp/data.json assets
           rm -rf .templates
-      - name: Draw the contribution snake
-        continue-on-error: true
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: kaz004
-          outputs: |
-            assets/snake-dark.svg?color_snake=#f59e0b&color_dots=#161b22,#5c3a0c,#8f5a10,#c97d12,#fbbf24
-            assets/snake-light.svg?color_snake=#1f2937&color_dots=#ebedf0,#fde3b0,#f9c25c,#e8960c,#a85f00
       - name: Commit generated graph
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
