@@ -14,7 +14,7 @@ if (days.length < 300) throw new Error(`Expected a year of days, got ${days.leng
 const profile = {
   login: user.login,
   name: user.name.trim(),
-  headline: 'I build web apps, browser extensions and AI tools.',
+  headline: 'I build web apps, browser extensions and AI tools',
   joinedYear: new Date(user.createdAt).getFullYear(),
   followers: 0,
   repos: [],
