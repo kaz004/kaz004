@@ -1,0 +1,8 @@
+query($login: String!, $endCursor: String) {
+  user(login: $login) {
+    pullRequests(first: 100, after: $endCursor, states: [OPEN, MERGED], orderBy: { field: CREATED_AT, direction: DESC }) {
+      pageInfo { hasNextPage endCursor }
+      nodes { number title url state isDraft mergedAt createdAt repository { nameWithOwner name isPrivate owner { login } } }
+    }
+  }
+}

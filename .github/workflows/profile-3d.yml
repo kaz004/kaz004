@@ -2,7 +2,7 @@ name: Update profile graphics
 
 on:
   schedule:
-    - cron: "25 18 * * *"
+    - cron: "25 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -41,8 +41,17 @@ jobs:
           node /tmp/hero.mjs /tmp/data.json assets
           node scripts/snake.mjs /tmp/data.json assets
           rm -rf .templates
+      - name: Update the open source tables
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api graphql --paginate --slurp -F login=kaz004 -f query="$(cat scripts/open-source.graphql)" > /tmp/pulls.json; then
+            node scripts/open-source.mjs /tmp/pulls.json README.md
+          else
+            echo "::warning::Could not read the pull requests, keeping the last tables"
+          fi
       - name: Commit generated graph
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: Update profile graphics
-          file_pattern: profile-3d-contrib/*.svg assets/streak.svg assets/singularity-*.svg assets/snake-*.svg
+          file_pattern: README.md profile-3d-contrib/*.svg assets/streak.svg assets/singularity-*.svg assets/snake-*.svg

@@ -33,18 +33,48 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 <a href="https://github.com/kaz004?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/more-dark.svg"><img width="410" src="assets/cards/more-light.svg" alt="More projects: view all repositories"></picture></a>
 </p>
 
-<p align="center"><b>Live demos:</b> <a href="https://kaz004.github.io/footnote-rag/">footnote-rag</a> · <a href="https://kaz004.github.io/deadletter-agent/">deadletter-agent</a> · <a href="https://lexipro.vercel.app">LEXIPRO</a></p>
+## Live demos
+
+<p align="center">
+<a href="https://kaz004.github.io/footnote-rag/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-footnote-rag-dark.png"><img width="270" src="assets/demos/demo-footnote-rag-light.png" alt="Open the footnote-rag live demo: ask questions across documents"></picture></a>
+<a href="https://kaz004.github.io/deadletter-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-deadletter-agent-dark.png"><img width="270" src="assets/demos/demo-deadletter-agent-light.png" alt="Open the deadletter-agent live demo: break it and watch it recover"></picture></a>
+<a href="https://lexipro.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-lexipro-dark.png"><img width="270" src="assets/demos/demo-lexipro-light.png" alt="Open the LEXIPRO live demo: legal workspace for India"></picture></a>
+</p>
 
 ## Open source contributions
 
-| Project | Contribution | Status |
+<!-- open-source:start -->
+### Merged (6)
+
+| Project | Contribution | Pull request |
 |:--|:--|:--|
-| **radare2** | Keeps existing data safe when memory runs out | [![Status](https://img.shields.io/github/pulls/detail/state/radareorg/radare2/28019?style=flat-square&label=)](https://github.com/radareorg/radare2/pull/28019) |
-| **AWS MCP servers** | Checks every page of results when analysing S3 usage | [![Status](https://img.shields.io/github/pulls/detail/state/awslabs/mcp/5409?style=flat-square&label=)](https://github.com/awslabs/mcp/pull/5409) |
-| **Relay** (Meta) | Adds missing imports to generated files | [![Status](https://img.shields.io/github/pulls/detail/state/meta/relay/5547?style=flat-square&label=)](https://github.com/meta/relay/pull/5547) |
-| **Shopify CLI** | Stops false type warnings in `app dev` | [![Status](https://img.shields.io/github/pulls/detail/state/Shopify/cli/9326?style=flat-square&label=)](https://github.com/Shopify/cli/pull/9326) |
-| **DeskcommCRM** | Makes filter labels take you to their field | [![Status](https://img.shields.io/github/pulls/detail/state/melgarafael/DeskcommCRM/7108?style=flat-square&label=)](https://github.com/melgarafael/DeskcommCRM/pull/7108) |
-| **academic-commercialization-agent** | Fixes the start button's layout on phones | [![Status](https://img.shields.io/github/pulls/detail/state/shuxiachai/academic-commercialization-agent/1304?style=flat-square&label=)](https://github.com/shuxiachai/academic-commercialization-agent/pull/1304) |
+| **SwipeIT** | Tells people that Apple sign-in is coming soon | [![#3 merged](https://img.shields.io/badge/%233-merged-8250df?style=flat-square)](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/3) |
+| **SwipeIT** | Turns off Apple sign-in until it is built | [![#2 merged](https://img.shields.io/badge/%232-merged-8250df?style=flat-square)](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/2) |
+| **SwipeIT** | Stops login page buttons from submitting the form | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/1) |
+| **academic-commercialization-agent** | Fixes the start button's layout on phones | [![#1304 merged](https://img.shields.io/badge/%231304-merged-8250df?style=flat-square)](https://github.com/shuxiachai/academic-commercialization-agent/pull/1304) |
+| **DeskcommCRM** | Makes filter labels take you to their field | [![#7108 merged](https://img.shields.io/badge/%237108-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7108) |
+| **TurantCare** | Repairs sign-in settings and user profiles | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/workharsh4u-tech/TurantCare/pull/1) |
+
+### Waiting for review (15)
+
+| Project | Contribution | Pull request |
+|:--|:--|:--|
+| **libgeotiff (OSGeo)** | Fixes a crash on very large numbers in map projections | [![#159 open](https://img.shields.io/badge/%23159-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/159) |
+| **volesti (GeomScale)** | Samples random shapes from the correct distribution | [![#551 open](https://img.shields.io/badge/%23551-open-2da44e?style=flat-square)](https://github.com/GeomScale/volesti/pull/551) |
+| **libgeotiff (OSGeo)** | Fixes memory errors when reading and writing GeoKeys | [![#158 open](https://img.shields.io/badge/%23158-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/158) |
+| **pupnp** | Makes copied XML nodes editable once inserted | [![#747 open](https://img.shields.io/badge/%23747-open-2da44e?style=flat-square)](https://github.com/pupnp/pupnp/pull/747) |
+| **pupnp** | Returns the right result for XML nodes without children | [![#746 open](https://img.shields.io/badge/%23746-open-2da44e?style=flat-square)](https://github.com/pupnp/pupnp/pull/746) |
+| **shapelib (OSGeo)** | Stops a widened column from making a table unreadable | [![#203 open](https://img.shields.io/badge/%23203-open-2da44e?style=flat-square)](https://github.com/OSGeo/shapelib/pull/203) |
+| **Scrum Helper (FOSSASIA)** | Keeps the repository list when one repository cannot be read | [![#1062 open](https://img.shields.io/badge/%231062-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1062) |
+| **radare2** | Fixes a memory overflow when loading file types | [![#28025 open](https://img.shields.io/badge/%2328025-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28025) |
+| **Relay (Meta)** | Adds missing imports to generated files | [![#5547 open](https://img.shields.io/badge/%235547-open-2da44e?style=flat-square)](https://github.com/meta/relay/pull/5547) |
+| **AWS MCP servers** | Checks every page of results when analysing S3 usage | [![#5409 open](https://img.shields.io/badge/%235409-open-2da44e?style=flat-square)](https://github.com/awslabs/mcp/pull/5409) |
+| **DeskcommCRM** | Makes phone number labels take you to their field | [![#7141 open](https://img.shields.io/badge/%237141-open-2da44e?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7141) |
+| **Shopify CLI** | Stops false type warnings in `app dev` | [![#9326 open](https://img.shields.io/badge/%239326-open-2da44e?style=flat-square)](https://github.com/Shopify/cli/pull/9326) |
+| **aerotizen** | Makes the development server work on Windows | [![#551 open](https://img.shields.io/badge/%23551-open-2da44e?style=flat-square)](https://github.com/helalaou/aerotizen/pull/551) |
+| **radare2** | Keeps existing data safe when memory runs out | [![#28019 open](https://img.shields.io/badge/%2328019-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28019) |
+| **aerotizen** | Closes Settings when you hold the Back button | [![#546 open](https://img.shields.io/badge/%23546-open-2da44e?style=flat-square)](https://github.com/helalaou/aerotizen/pull/546) |
+<!-- open-source:end -->
 
 ## Tech stack
 
