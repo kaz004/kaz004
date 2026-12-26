@@ -44,10 +44,13 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 ## Open source contributions
 
 <!-- open-source:start -->
-### Merged (6)
+### Merged (9)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
+| **pupnp** | Makes copied XML nodes editable once inserted | [![#747 merged](https://img.shields.io/badge/%23747-merged-8250df?style=flat-square)](https://github.com/pupnp/pupnp/pull/747) |
+| **aerotizen** | Makes the development server work on Windows | [![#551 merged](https://img.shields.io/badge/%23551-merged-8250df?style=flat-square)](https://github.com/helalaou/aerotizen/pull/551) |
+| **pupnp** | Returns the right result for XML nodes without children | [![#746 merged](https://img.shields.io/badge/%23746-merged-8250df?style=flat-square)](https://github.com/pupnp/pupnp/pull/746) |
 | **SwipeIT** | Tells people that Apple sign-in is coming soon | [![#3 merged](https://img.shields.io/badge/%233-merged-8250df?style=flat-square)](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/3) |
 | **SwipeIT** | Turns off Apple sign-in until it is built | [![#2 merged](https://img.shields.io/badge/%232-merged-8250df?style=flat-square)](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/2) |
 | **SwipeIT** | Stops login page buttons from submitting the form | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/1) |
@@ -55,15 +58,13 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **DeskcommCRM** | Makes filter labels take you to their field | [![#7108 merged](https://img.shields.io/badge/%237108-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7108) |
 | **TurantCare** | Repairs sign-in settings and user profiles | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/workharsh4u-tech/TurantCare/pull/1) |
 
-### Waiting for review (15)
+### Waiting for review (12)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
 | **libgeotiff (OSGeo)** | Fixes a crash on very large numbers in map projections | [![#159 open](https://img.shields.io/badge/%23159-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/159) |
 | **volesti (GeomScale)** | Samples random shapes from the correct distribution | [![#551 open](https://img.shields.io/badge/%23551-open-2da44e?style=flat-square)](https://github.com/GeomScale/volesti/pull/551) |
 | **libgeotiff (OSGeo)** | Fixes memory errors when reading and writing GeoKeys | [![#158 open](https://img.shields.io/badge/%23158-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/158) |
-| **pupnp** | Makes copied XML nodes editable once inserted | [![#747 open](https://img.shields.io/badge/%23747-open-2da44e?style=flat-square)](https://github.com/pupnp/pupnp/pull/747) |
-| **pupnp** | Returns the right result for XML nodes without children | [![#746 open](https://img.shields.io/badge/%23746-open-2da44e?style=flat-square)](https://github.com/pupnp/pupnp/pull/746) |
 | **shapelib (OSGeo)** | Stops a widened column from making a table unreadable | [![#203 open](https://img.shields.io/badge/%23203-open-2da44e?style=flat-square)](https://github.com/OSGeo/shapelib/pull/203) |
 | **Scrum Helper (FOSSASIA)** | Keeps the repository list when one repository cannot be read | [![#1062 open](https://img.shields.io/badge/%231062-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1062) |
 | **radare2** | Fixes a memory overflow when loading file types | [![#28025 open](https://img.shields.io/badge/%2328025-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28025) |
@@ -71,7 +72,6 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **AWS MCP servers** | Checks every page of results when analysing S3 usage | [![#5409 open](https://img.shields.io/badge/%235409-open-2da44e?style=flat-square)](https://github.com/awslabs/mcp/pull/5409) |
 | **DeskcommCRM** | Makes phone number labels take you to their field | [![#7141 open](https://img.shields.io/badge/%237141-open-2da44e?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7141) |
 | **Shopify CLI** | Stops false type warnings in `app dev` | [![#9326 open](https://img.shields.io/badge/%239326-open-2da44e?style=flat-square)](https://github.com/Shopify/cli/pull/9326) |
-| **aerotizen** | Makes the development server work on Windows | [![#551 open](https://img.shields.io/badge/%23551-open-2da44e?style=flat-square)](https://github.com/helalaou/aerotizen/pull/551) |
 | **radare2** | Keeps existing data safe when memory runs out | [![#28019 open](https://img.shields.io/badge/%2328019-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28019) |
 | **aerotizen** | Closes Settings when you hold the Back button | [![#546 open](https://img.shields.io/badge/%23546-open-2da44e?style=flat-square)](https://github.com/helalaou/aerotizen/pull/546) |
 <!-- open-source:end -->
