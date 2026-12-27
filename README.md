@@ -44,10 +44,11 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 ## Open source contributions
 
 <!-- open-source:start -->
-### Merged (13)
+### Merged (14)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
+| **DeskcommCRM** | Makes phone number labels take you to their field | [![#7141 merged](https://img.shields.io/badge/%237141-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7141) |
 | **radare2** | Emit DWARF symbol string offsets in one pass | [![#28035 merged](https://img.shields.io/badge/%2328035-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28035) |
 | **radare2** | Test magic table capacity after a failed resize | [![#28036 merged](https://img.shields.io/badge/%2328036-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28036) |
 | **radare2** | Fix EVM breakpoint lookup and address ordering | [![#28034 merged](https://img.shields.io/badge/%2328034-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28034) |
@@ -62,10 +63,14 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **DeskcommCRM** | Makes filter labels take you to their field | [![#7108 merged](https://img.shields.io/badge/%237108-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7108) |
 | **TurantCare** | Repairs sign-in settings and user profiles | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/workharsh4u-tech/TurantCare/pull/1) |
 
-### Waiting for review (11)
+### Waiting for review (13)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
+| **powershell-dsc-pullserver** | Read the root module version before storing DSC uploads | [![#96 open](https://img.shields.io/badge/%2396-open-2da44e?style=flat-square)](https://github.com/openinfraops/powershell-dsc-pullserver/pull/96) |
+| **voxwire** | Release recording URLs when switching calls | [![#96 open](https://img.shields.io/badge/%2396-open-2da44e?style=flat-square)](https://github.com/AnjalLLL/voxwire/pull/96) |
+| **Scrum Helper (FOSSASIA)** | Restore Auto Labeler for fork PRs and update file rules for v5 | [![#1078 open](https://img.shields.io/badge/%231078-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1078) |
+| **radare2** | Reject incomplete block and function fingerprints | [![#28039 open](https://img.shields.io/badge/%2328039-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28039) |
 | **libgeotiff (OSGeo)** | Fixes a crash on very large numbers in map projections | [![#159 open](https://img.shields.io/badge/%23159-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/159) |
 | **volesti (GeomScale)** | Samples random shapes from the correct distribution | [![#551 open](https://img.shields.io/badge/%23551-open-2da44e?style=flat-square)](https://github.com/GeomScale/volesti/pull/551) |
 | **libgeotiff (OSGeo)** | Fixes memory errors when reading and writing GeoKeys | [![#158 open](https://img.shields.io/badge/%23158-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/158) |
@@ -73,9 +78,7 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **Scrum Helper (FOSSASIA)** | Keeps the repository list when one repository cannot be read | [![#1062 open](https://img.shields.io/badge/%231062-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1062) |
 | **Relay (Meta)** | Adds missing imports to generated files | [![#5547 open](https://img.shields.io/badge/%235547-open-2da44e?style=flat-square)](https://github.com/meta/relay/pull/5547) |
 | **AWS MCP servers** | Checks every page of results when analysing S3 usage | [![#5409 open](https://img.shields.io/badge/%235409-open-2da44e?style=flat-square)](https://github.com/awslabs/mcp/pull/5409) |
-| **DeskcommCRM** | Makes phone number labels take you to their field | [![#7141 open](https://img.shields.io/badge/%237141-open-2da44e?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7141) |
 | **Shopify CLI** | Stops false type warnings in `app dev` | [![#9326 open](https://img.shields.io/badge/%239326-open-2da44e?style=flat-square)](https://github.com/Shopify/cli/pull/9326) |
-| **radare2** | Keeps existing data safe when memory runs out | [![#28019 open](https://img.shields.io/badge/%2328019-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28019) |
 | **aerotizen** | Closes Settings when you hold the Back button | [![#546 open](https://img.shields.io/badge/%23546-open-2da44e?style=flat-square)](https://github.com/helalaou/aerotizen/pull/546) |
 <!-- open-source:end -->
 
