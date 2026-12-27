@@ -44,10 +44,14 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 ## Open source contributions
 
 <!-- open-source:start -->
-### Merged (9)
+### Merged (13)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
+| **radare2** | Emit DWARF symbol string offsets in one pass | [![#28035 merged](https://img.shields.io/badge/%2328035-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28035) |
+| **radare2** | Test magic table capacity after a failed resize | [![#28036 merged](https://img.shields.io/badge/%2328036-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28036) |
+| **radare2** | Fix EVM breakpoint lookup and address ordering | [![#28034 merged](https://img.shields.io/badge/%2328034-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28034) |
+| **radare2** | Fixes a memory overflow when loading file types | [![#28025 merged](https://img.shields.io/badge/%2328025-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28025) |
 | **pupnp** | Makes copied XML nodes editable once inserted | [![#747 merged](https://img.shields.io/badge/%23747-merged-8250df?style=flat-square)](https://github.com/pupnp/pupnp/pull/747) |
 | **aerotizen** | Makes the development server work on Windows | [![#551 merged](https://img.shields.io/badge/%23551-merged-8250df?style=flat-square)](https://github.com/helalaou/aerotizen/pull/551) |
 | **pupnp** | Returns the right result for XML nodes without children | [![#746 merged](https://img.shields.io/badge/%23746-merged-8250df?style=flat-square)](https://github.com/pupnp/pupnp/pull/746) |
@@ -58,7 +62,7 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **DeskcommCRM** | Makes filter labels take you to their field | [![#7108 merged](https://img.shields.io/badge/%237108-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7108) |
 | **TurantCare** | Repairs sign-in settings and user profiles | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/workharsh4u-tech/TurantCare/pull/1) |
 
-### Waiting for review (12)
+### Waiting for review (11)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
@@ -67,7 +71,6 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **libgeotiff (OSGeo)** | Fixes memory errors when reading and writing GeoKeys | [![#158 open](https://img.shields.io/badge/%23158-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/158) |
 | **shapelib (OSGeo)** | Stops a widened column from making a table unreadable | [![#203 open](https://img.shields.io/badge/%23203-open-2da44e?style=flat-square)](https://github.com/OSGeo/shapelib/pull/203) |
 | **Scrum Helper (FOSSASIA)** | Keeps the repository list when one repository cannot be read | [![#1062 open](https://img.shields.io/badge/%231062-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1062) |
-| **radare2** | Fixes a memory overflow when loading file types | [![#28025 open](https://img.shields.io/badge/%2328025-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28025) |
 | **Relay (Meta)** | Adds missing imports to generated files | [![#5547 open](https://img.shields.io/badge/%235547-open-2da44e?style=flat-square)](https://github.com/meta/relay/pull/5547) |
 | **AWS MCP servers** | Checks every page of results when analysing S3 usage | [![#5409 open](https://img.shields.io/badge/%235409-open-2da44e?style=flat-square)](https://github.com/awslabs/mcp/pull/5409) |
 | **DeskcommCRM** | Makes phone number labels take you to their field | [![#7141 open](https://img.shields.io/badge/%237141-open-2da44e?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7141) |
