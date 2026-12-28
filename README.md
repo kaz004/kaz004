@@ -44,10 +44,11 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 ## Open source contributions
 
 <!-- open-source:start -->
-### Merged (14)
+### Merged (15)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
+| **voxwire** | Release recording URLs when switching calls | [![#96 merged](https://img.shields.io/badge/%2396-merged-8250df?style=flat-square)](https://github.com/AnjalLLL/voxwire/pull/96) |
 | **DeskcommCRM** | Makes phone number labels take you to their field | [![#7141 merged](https://img.shields.io/badge/%237141-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7141) |
 | **radare2** | Emit DWARF symbol string offsets in one pass | [![#28035 merged](https://img.shields.io/badge/%2328035-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28035) |
 | **radare2** | Test magic table capacity after a failed resize | [![#28036 merged](https://img.shields.io/badge/%2328036-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28036) |
@@ -63,12 +64,11 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **DeskcommCRM** | Makes filter labels take you to their field | [![#7108 merged](https://img.shields.io/badge/%237108-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7108) |
 | **TurantCare** | Repairs sign-in settings and user profiles | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/workharsh4u-tech/TurantCare/pull/1) |
 
-### Waiting for review (13)
+### Waiting for review (12)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
 | **powershell-dsc-pullserver** | Read the root module version before storing DSC uploads | [![#96 open](https://img.shields.io/badge/%2396-open-2da44e?style=flat-square)](https://github.com/openinfraops/powershell-dsc-pullserver/pull/96) |
-| **voxwire** | Release recording URLs when switching calls | [![#96 open](https://img.shields.io/badge/%2396-open-2da44e?style=flat-square)](https://github.com/AnjalLLL/voxwire/pull/96) |
 | **Scrum Helper (FOSSASIA)** | Restore Auto Labeler for fork PRs and update file rules for v5 | [![#1078 open](https://img.shields.io/badge/%231078-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1078) |
 | **radare2** | Reject incomplete block and function fingerprints | [![#28039 open](https://img.shields.io/badge/%2328039-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28039) |
 | **libgeotiff (OSGeo)** | Fixes a crash on very large numbers in map projections | [![#159 open](https://img.shields.io/badge/%23159-open-2da44e?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/159) |
