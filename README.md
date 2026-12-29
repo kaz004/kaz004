@@ -44,10 +44,11 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 ## Open source contributions
 
 <!-- open-source:start -->
-### Merged (18)
+### Merged (19)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
+| **radare2** | Reject incomplete block and function fingerprints | [![#28039 merged](https://img.shields.io/badge/%2328039-merged-8250df?style=flat-square)](https://github.com/radareorg/radare2/pull/28039) |
 | **aerotizen** | Closes Settings when you hold the Back button | [![#546 merged](https://img.shields.io/badge/%23546-merged-8250df?style=flat-square)](https://github.com/helalaou/aerotizen/pull/546) |
 | **libgeotiff (OSGeo)** | Fixes memory errors when reading and writing GeoKeys | [![#158 merged](https://img.shields.io/badge/%23158-merged-8250df?style=flat-square)](https://github.com/OSGeo/libgeotiff/pull/158) |
 | **powershell-dsc-pullserver** | Read the root module version before storing DSC uploads | [![#96 merged](https://img.shields.io/badge/%2396-merged-8250df?style=flat-square)](https://github.com/openinfraops/powershell-dsc-pullserver/pull/96) |
@@ -67,12 +68,11 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **DeskcommCRM** | Makes filter labels take you to their field | [![#7108 merged](https://img.shields.io/badge/%237108-merged-8250df?style=flat-square)](https://github.com/melgarafael/DeskcommCRM/pull/7108) |
 | **TurantCare** | Repairs sign-in settings and user profiles | [![#1 merged](https://img.shields.io/badge/%231-merged-8250df?style=flat-square)](https://github.com/workharsh4u-tech/TurantCare/pull/1) |
 
-### Waiting for review (8)
+### Waiting for review (7)
 
 | Project | Contribution | Pull request |
 |:--|:--|:--|
 | **Scrum Helper (FOSSASIA)** | Restore Auto Labeler for fork PRs and update file rules for v5 | [![#1078 open](https://img.shields.io/badge/%231078-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1078) |
-| **radare2** | Reject incomplete block and function fingerprints | [![#28039 open](https://img.shields.io/badge/%2328039-open-2da44e?style=flat-square)](https://github.com/radareorg/radare2/pull/28039) |
 | **volesti (GeomScale)** | Samples random shapes from the correct distribution | [![#551 open](https://img.shields.io/badge/%23551-open-2da44e?style=flat-square)](https://github.com/GeomScale/volesti/pull/551) |
 | **shapelib (OSGeo)** | Stops a widened column from making a table unreadable | [![#203 open](https://img.shields.io/badge/%23203-open-2da44e?style=flat-square)](https://github.com/OSGeo/shapelib/pull/203) |
 | **Scrum Helper (FOSSASIA)** | Keeps the repository list when one repository cannot be read | [![#1062 open](https://img.shields.io/badge/%231062-open-2da44e?style=flat-square)](https://github.com/fossasia/scrum_helper/pull/1062) |
