@@ -10,6 +10,7 @@ const START = '<!-- open-source:start -->';
 const END = '<!-- open-source:end -->';
 
 const PROJECTS = {
+  'openinfraops/powershell-dsc-pullserver': 'PowerShell DSC Pull Server',
   'awslabs/mcp': 'AWS MCP servers',
   'meta/relay': 'Relay (Meta)',
   'Shopify/cli': 'Shopify CLI',
@@ -48,32 +49,69 @@ const tidy = (title) => {
   return (text[0].toUpperCase() + text.slice(1)).replace(/[<>|\\[\]]/g, (c) => `&#${c.charCodeAt(0)};`);
 };
 
-const pulls = JSON.parse(fs.readFileSync(dataFile, 'utf8'))
+const pages = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
+if (!pages.length || pages.some(page => page.errors?.length) ||
+    pages.at(-1).data.user.pullRequests.pageInfo.hasNextPage !== false) {
+  throw new Error('Incomplete GitHub response, preserving the current profile');
+}
+const pulls = pages
   .flatMap((page) => page.data.user.pullRequests.nodes)
-  .filter((p) => !p.repository.isPrivate && p.repository.owner.login !== LOGIN && !p.isDraft);
-if (!pulls.length) throw new Error('No pull requests found, keeping the old tables');
+  .filter((p) => !p.repository.isPrivate && p.repository.owner.login.toLowerCase() !== LOGIN && !p.isDraft)
+  .filter(p => p.state === 'MERGED' || p.state === 'OPEN');
+if (!pulls.some(p => p.state === 'MERGED')) throw new Error('Missing merged history, keeping the old tables');
+
+const badges = new Map();
+function badge(p) {
+  if (!Number.isSafeInteger(p.number) || p.number < 1) throw new Error('Invalid PR number');
+  const merged = p.state === 'MERGED';
+  const label = merged ? 'merged' : 'open';
+  const color = merged ? '#7441bc' : '#157246';
+  const name = `${label}-${p.number}.svg`;
+  const width = 34 + String(p.number).length * 9;
+  const total = width + (merged ? 70 : 53);
+  badges.set(name, `<svg xmlns="http://www.w3.org/2000/svg" width="${total}" height="26" viewBox="0 0 ${total} 26">
+<rect width="${total}" height="26" rx="6" fill="${color}"/>
+<path fill="#30343e" d="M6 0H${width}V26H6Q0 26 0 20V6Q0 0 6 0Z"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14" fill="#fff" text-anchor="middle">
+<text x="${width/2}" y="18">#${p.number}</text><text x="${(total+width)/2}" y="18">${label}</text>
+</g></svg>\n`);
+  const small = `small-${name}`;
+  badges.set(small, `<svg xmlns="http://www.w3.org/2000/svg" width="76" height="32" viewBox="0 0 76 32">
+<rect width="76" height="32" rx="7" fill="${color}"/>
+<text font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="18" fill="white" text-anchor="middle" x="38" y="22">#${p.number}</text>
+</svg>\n`);
+  return `<a href="${p.url}"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/${small}"><img src="assets/pr-badges/${name}" alt="#${p.number} ${label}"></picture></a>`;
+}
 
 const row = (p) => {
   const id = `${p.repository.nameWithOwner}#${p.number}`;
-  const project = PROJECTS[p.repository.nameWithOwner] ?? p.repository.name;
+  const project = (PROJECTS[p.repository.nameWithOwner] ?? p.repository.name)
+    .replace(/([a-z])([A-Z])/g, '$1&#8203;$2')
+    .replace(/([a-zA-Z0-9]{9})(?=[a-zA-Z0-9])/g, '$1&#8203;');
   const change = WORDING[id] ?? tidy(p.title);
-  return `| [**#${p.number}**](${p.url}) | **${project}** · ${change} |`;
+  return `| **${project}** | ${change} | ${badge(p)} |`;
 };
-const table = (list) => ['| PR | Project and contribution |', '|:--|:--|', ...list.map(row)].join('\n');
+const table = (list) => ['| Project | Contribution | PR&nbsp;link |', '|:--|:--|:--:|', ...list.map(row)].join('\n');
 const newest = (key) => (a, b) => b[key].localeCompare(a[key]);
 const merged = pulls.filter((p) => p.state === 'MERGED').sort(newest('mergedAt'));
 const open = pulls.filter((p) => p.state === 'OPEN').sort(newest('createdAt'));
 const parts = [];
 const projectCount = new Set(merged.map(p => p.repository.nameWithOwner.toLowerCase())).size;
 const landscape = path.join(path.dirname(readmeFile), 'assets', 'singularity-sunset.svg');
-fs.writeFileSync(landscape, sunset(merged.length, projectCount, open.length));
 parts.push(`<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: ${merged.length} merged PRs across ${projectCount} projects and ${open.length} open PRs">`);
 if (merged.length) parts.push(`### Merged (${merged.length})\n\n${table(merged)}`);
-if (open.length) parts.push(`### Waiting for review (${open.length})\n\n${table(open)}`);
+if (open.length) parts.push(`### Open pull requests (${open.length})\n\n${table(open)}`);
 
 const readme = fs.readFileSync(readmeFile, 'utf8');
 const from = readme.indexOf(START);
 const to = readme.indexOf(END);
 if (from < 0 || to < from) throw new Error('The open source markers are missing from the README');
+const badgeDir = path.join(path.dirname(readmeFile), 'assets', 'pr-badges');
+fs.mkdirSync(badgeDir, {recursive: true});
+for (const [name, svg] of badges) fs.writeFileSync(path.join(badgeDir, name), svg);
+for (const name of fs.readdirSync(badgeDir)) {
+  if (/^(small-)?(merged|open)-\d+\.svg$/.test(name) && !badges.has(name)) fs.unlinkSync(path.join(badgeDir, name));
+}
+fs.writeFileSync(landscape, sunset(merged.length, projectCount, open.length));
 fs.writeFileSync(readmeFile, `${readme.slice(0, from + START.length)}\n${parts.join('\n\n')}\n${readme.slice(to)}`);
 console.log(`${merged.length} merged, ${open.length} open`);

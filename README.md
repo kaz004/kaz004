@@ -52,39 +52,39 @@ I'm **Kavyansh Singh**, a BTech computer science student and full-stack develope
 
 ### Merged (19)
 
-| PR | Project and contribution |
-|:--|:--|
-| [**#28039**](https://github.com/radareorg/radare2/pull/28039) | **radare2** · Reject incomplete block and function fingerprints |
-| [**#546**](https://github.com/helalaou/aerotizen/pull/546) | **aerotizen** · Closes Settings when you hold the Back button |
-| [**#158**](https://github.com/OSGeo/libgeotiff/pull/158) | **libgeotiff (OSGeo)** · Fixes memory errors when reading and writing GeoKeys |
-| [**#96**](https://github.com/openinfraops/powershell-dsc-pullserver/pull/96) | **powershell-dsc-pullserver** · Read the root module version before storing DSC uploads |
-| [**#96**](https://github.com/AnjalLLL/voxwire/pull/96) | **voxwire** · Release recording URLs when switching calls |
-| [**#7141**](https://github.com/melgarafael/DeskcommCRM/pull/7141) | **DeskcommCRM** · Makes phone number labels take you to their field |
-| [**#28035**](https://github.com/radareorg/radare2/pull/28035) | **radare2** · Emit DWARF symbol string offsets in one pass |
-| [**#28036**](https://github.com/radareorg/radare2/pull/28036) | **radare2** · Test magic table capacity after a failed resize |
-| [**#28034**](https://github.com/radareorg/radare2/pull/28034) | **radare2** · Fix EVM breakpoint lookup and address ordering |
-| [**#28025**](https://github.com/radareorg/radare2/pull/28025) | **radare2** · Fixes a memory overflow when loading file types |
-| [**#747**](https://github.com/pupnp/pupnp/pull/747) | **pupnp** · Makes copied XML nodes editable once inserted |
-| [**#551**](https://github.com/helalaou/aerotizen/pull/551) | **aerotizen** · Makes the development server work on Windows |
-| [**#746**](https://github.com/pupnp/pupnp/pull/746) | **pupnp** · Returns the right result for XML nodes without children |
-| [**#3**](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/3) | **SwipeIT** · Tells people that Apple sign-in is coming soon |
-| [**#2**](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/2) | **SwipeIT** · Turns off Apple sign-in until it is built |
-| [**#1**](https://github.com/Aryan-Dot-Dev/SwipeIT/pull/1) | **SwipeIT** · Stops login page buttons from submitting the form |
-| [**#1304**](https://github.com/shuxiachai/academic-commercialization-agent/pull/1304) | **academic-commercialization-agent** · Fixes the start button's layout on phones |
-| [**#7108**](https://github.com/melgarafael/DeskcommCRM/pull/7108) | **DeskcommCRM** · Makes filter labels take you to their field |
-| [**#1**](https://github.com/workharsh4u-tech/TurantCare/pull/1) | **TurantCare** · Repairs sign-in settings and user profiles |
+| Project | Contribution | PR&nbsp;link |
+|:--|:--|:--:|
+| **radare2** | Reject incomplete block and function fingerprints | <a href="https://github.com/radareorg/radare2/pull/28039"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-28039.svg"><img src="assets/pr-badges/merged-28039.svg" alt="#28039 merged"></picture></a> |
+| **aerotizen** | Closes Settings when you hold the Back button | <a href="https://github.com/helalaou/aerotizen/pull/546"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-546.svg"><img src="assets/pr-badges/merged-546.svg" alt="#546 merged"></picture></a> |
+| **libgeotif&#8203;f (OSGeo)** | Fixes memory errors when reading and writing GeoKeys | <a href="https://github.com/OSGeo/libgeotiff/pull/158"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-158.svg"><img src="assets/pr-badges/merged-158.svg" alt="#158 merged"></picture></a> |
+| **Power&#8203;Shell DSC Pull Server** | Read the root module version before storing DSC uploads | <a href="https://github.com/openinfraops/powershell-dsc-pullserver/pull/96"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-96.svg"><img src="assets/pr-badges/merged-96.svg" alt="#96 merged"></picture></a> |
+| **voxwire** | Release recording URLs when switching calls | <a href="https://github.com/AnjalLLL/voxwire/pull/96"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-96.svg"><img src="assets/pr-badges/merged-96.svg" alt="#96 merged"></picture></a> |
+| **Deskcomm&#8203;CRM** | Makes phone number labels take you to their field | <a href="https://github.com/melgarafael/DeskcommCRM/pull/7141"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-7141.svg"><img src="assets/pr-badges/merged-7141.svg" alt="#7141 merged"></picture></a> |
+| **radare2** | Emit DWARF symbol string offsets in one pass | <a href="https://github.com/radareorg/radare2/pull/28035"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-28035.svg"><img src="assets/pr-badges/merged-28035.svg" alt="#28035 merged"></picture></a> |
+| **radare2** | Test magic table capacity after a failed resize | <a href="https://github.com/radareorg/radare2/pull/28036"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-28036.svg"><img src="assets/pr-badges/merged-28036.svg" alt="#28036 merged"></picture></a> |
+| **radare2** | Fix EVM breakpoint lookup and address ordering | <a href="https://github.com/radareorg/radare2/pull/28034"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-28034.svg"><img src="assets/pr-badges/merged-28034.svg" alt="#28034 merged"></picture></a> |
+| **radare2** | Fixes a memory overflow when loading file types | <a href="https://github.com/radareorg/radare2/pull/28025"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-28025.svg"><img src="assets/pr-badges/merged-28025.svg" alt="#28025 merged"></picture></a> |
+| **pupnp** | Makes copied XML nodes editable once inserted | <a href="https://github.com/pupnp/pupnp/pull/747"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-747.svg"><img src="assets/pr-badges/merged-747.svg" alt="#747 merged"></picture></a> |
+| **aerotizen** | Makes the development server work on Windows | <a href="https://github.com/helalaou/aerotizen/pull/551"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-551.svg"><img src="assets/pr-badges/merged-551.svg" alt="#551 merged"></picture></a> |
+| **pupnp** | Returns the right result for XML nodes without children | <a href="https://github.com/pupnp/pupnp/pull/746"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-746.svg"><img src="assets/pr-badges/merged-746.svg" alt="#746 merged"></picture></a> |
+| **Swipe&#8203;IT** | Tells people that Apple sign-in is coming soon | <a href="https://github.com/Aryan-Dot-Dev/SwipeIT/pull/3"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-3.svg"><img src="assets/pr-badges/merged-3.svg" alt="#3 merged"></picture></a> |
+| **Swipe&#8203;IT** | Turns off Apple sign-in until it is built | <a href="https://github.com/Aryan-Dot-Dev/SwipeIT/pull/2"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-2.svg"><img src="assets/pr-badges/merged-2.svg" alt="#2 merged"></picture></a> |
+| **Swipe&#8203;IT** | Stops login page buttons from submitting the form | <a href="https://github.com/Aryan-Dot-Dev/SwipeIT/pull/1"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-1.svg"><img src="assets/pr-badges/merged-1.svg" alt="#1 merged"></picture></a> |
+| **academic-commercia&#8203;lization-agent** | Fixes the start button's layout on phones | <a href="https://github.com/shuxiachai/academic-commercialization-agent/pull/1304"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-1304.svg"><img src="assets/pr-badges/merged-1304.svg" alt="#1304 merged"></picture></a> |
+| **Deskcomm&#8203;CRM** | Makes filter labels take you to their field | <a href="https://github.com/melgarafael/DeskcommCRM/pull/7108"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-7108.svg"><img src="assets/pr-badges/merged-7108.svg" alt="#7108 merged"></picture></a> |
+| **Turant&#8203;Care** | Repairs sign-in settings and user profiles | <a href="https://github.com/workharsh4u-tech/TurantCare/pull/1"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-1.svg"><img src="assets/pr-badges/merged-1.svg" alt="#1 merged"></picture></a> |
 
-### Waiting for review (7)
+### Open pull requests (7)
 
-| PR | Project and contribution |
-|:--|:--|
-| [**#1078**](https://github.com/fossasia/scrum_helper/pull/1078) | **Scrum Helper (FOSSASIA)** · Restore Auto Labeler for fork PRs and update file rules for v5 |
-| [**#551**](https://github.com/GeomScale/volesti/pull/551) | **volesti (GeomScale)** · Samples random shapes from the correct distribution |
-| [**#203**](https://github.com/OSGeo/shapelib/pull/203) | **shapelib (OSGeo)** · Stops a widened column from making a table unreadable |
-| [**#1062**](https://github.com/fossasia/scrum_helper/pull/1062) | **Scrum Helper (FOSSASIA)** · Keeps the repository list when one repository cannot be read |
-| [**#5547**](https://github.com/meta/relay/pull/5547) | **Relay (Meta)** · Adds missing imports to generated files |
-| [**#5409**](https://github.com/awslabs/mcp/pull/5409) | **AWS MCP servers** · Checks every page of results when analysing S3 usage |
-| [**#9326**](https://github.com/Shopify/cli/pull/9326) | **Shopify CLI** · Stops false type warnings in `app dev` |
+| Project | Contribution | PR&nbsp;link |
+|:--|:--|:--:|
+| **Scrum Helper (FOSSASIA)** | Restore Auto Labeler for fork PRs and update file rules for v5 | <a href="https://github.com/fossasia/scrum_helper/pull/1078"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-1078.svg"><img src="assets/pr-badges/open-1078.svg" alt="#1078 open"></picture></a> |
+| **volesti (Geom&#8203;Scale)** | Samples random shapes from the correct distribution | <a href="https://github.com/GeomScale/volesti/pull/551"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-551.svg"><img src="assets/pr-badges/open-551.svg" alt="#551 open"></picture></a> |
+| **shapelib (OSGeo)** | Stops a widened column from making a table unreadable | <a href="https://github.com/OSGeo/shapelib/pull/203"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-203.svg"><img src="assets/pr-badges/open-203.svg" alt="#203 open"></picture></a> |
+| **Scrum Helper (FOSSASIA)** | Keeps the repository list when one repository cannot be read | <a href="https://github.com/fossasia/scrum_helper/pull/1062"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-1062.svg"><img src="assets/pr-badges/open-1062.svg" alt="#1062 open"></picture></a> |
+| **Relay (Meta)** | Adds missing imports to generated files | <a href="https://github.com/meta/relay/pull/5547"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-5547.svg"><img src="assets/pr-badges/open-5547.svg" alt="#5547 open"></picture></a> |
+| **AWS MCP servers** | Checks every page of results when analysing S3 usage | <a href="https://github.com/awslabs/mcp/pull/5409"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-5409.svg"><img src="assets/pr-badges/open-5409.svg" alt="#5409 open"></picture></a> |
+| **Shopify CLI** | Stops false type warnings in `app dev` | <a href="https://github.com/Shopify/cli/pull/9326"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-9326.svg"><img src="assets/pr-badges/open-9326.svg" alt="#9326 open"></picture></a> |
 <!-- open-source:end -->
 
 ## What I'm exploring

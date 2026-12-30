@@ -1,0 +1,32 @@
+name: Refresh open source contributions
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-main-updates
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public pull request status
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api graphql --paginate --slurp -F login=kaz004 -f query="$(cat scripts/open-source.graphql)" > "$RUNNER_TEMP/pulls.json"
+      - name: Rebuild the cover, badges and tables
+        run: node scripts/open-source.mjs "$RUNNER_TEMP/pulls.json" README.md
+      - name: Save only changed profile files
+        run: |
+          git add -- README.md assets/singularity-sunset.svg assets/pr-badges
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh open source contributions'
+          git push origin HEAD:main
