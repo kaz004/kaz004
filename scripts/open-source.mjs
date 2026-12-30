@@ -1,6 +1,8 @@
 // Rewrites the open source tables in README.md from the pull requests I opened in other people's projects.
 // node scripts/open-source.mjs pulls.json README.md
 import fs from 'node:fs';
+import { sunset } from './landscape.mjs';
+import path from 'node:path';
 
 const [, , dataFile, readmeFile] = process.argv;
 const LOGIN = 'kaz004';
@@ -53,15 +55,19 @@ if (!pulls.length) throw new Error('No pull requests found, keeping the old tabl
 
 const row = (p) => {
   const id = `${p.repository.nameWithOwner}#${p.number}`;
-  const merged = p.state === 'MERGED';
-  const badge = `https://img.shields.io/badge/%23${p.number}-${merged ? 'merged-8250df' : 'open-2da44e'}?style=flat-square`;
-  return `| **${PROJECTS[p.repository.nameWithOwner] ?? p.repository.name}** | ${WORDING[id] ?? tidy(p.title)} | [![#${p.number} ${merged ? 'merged' : 'open'}](${badge})](${p.url}) |`;
+  const project = PROJECTS[p.repository.nameWithOwner] ?? p.repository.name;
+  const change = WORDING[id] ?? tidy(p.title);
+  return `| [**#${p.number}**](${p.url}) | **${project}** · ${change} |`;
 };
-const table = (list) => ['| Project | Contribution | Pull request |', '|:--|:--|:--|', ...list.map(row)].join('\n');
+const table = (list) => ['| PR | Project and contribution |', '|:--|:--|', ...list.map(row)].join('\n');
 const newest = (key) => (a, b) => b[key].localeCompare(a[key]);
 const merged = pulls.filter((p) => p.state === 'MERGED').sort(newest('mergedAt'));
 const open = pulls.filter((p) => p.state === 'OPEN').sort(newest('createdAt'));
 const parts = [];
+const projectCount = new Set(merged.map(p => p.repository.nameWithOwner.toLowerCase())).size;
+const landscape = path.join(path.dirname(readmeFile), 'assets', 'singularity-sunset.svg');
+fs.writeFileSync(landscape, sunset(merged.length, projectCount, open.length));
+parts.push(`<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: ${merged.length} merged PRs across ${projectCount} projects and ${open.length} open PRs">`);
 if (merged.length) parts.push(`### Merged (${merged.length})\n\n${table(merged)}`);
 if (open.length) parts.push(`### Waiting for review (${open.length})\n\n${table(open)}`);
 
