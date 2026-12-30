@@ -1,43 +1,49 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-dark.svg">
-  <img width="100%" src="assets/horizon-light.svg" alt="Kavyansh Singh (@kaz004) · Full-stack developer working on automation, developer tools and applied AI">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
+  <img width="100%" src="assets/singularity-hero-light.svg" alt="Kavyansh Singh, full stack developer. A black hole drawn from a year of GitHub contributions, one particle per day.">
 </picture>
 </p>
 
 <p align="center">
-  <a href="mailto:Kavyanshsngh@gmail.com"><strong>Work with me</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/kaz004?tab=repositories">Repositories</a> &nbsp; · &nbsp;
-  <a href="https://github.com/search?q=author%3Akaz004+is%3Apr+is%3Amerged&amp;type=pullrequests">Merged PRs</a>
+<a href="mailto:Kavyanshsngh@gmail.com"><img width="216" src="assets/link-contact.svg" alt="Work with me"></a>
+<a href="https://github.com/kaz004?tab=repositories"><img width="216" src="assets/link-projects.svg" alt="Repositories"></a>
+<a href="https://github.com/search?q=author%3Akaz004+is%3Apr+is%3Amerged&amp;type=pullrequests"><img width="216" src="assets/link-merged.svg" alt="Merged PRs"></a>
 </p>
 
-I'm **Kavyansh Singh**, a BTech computer science student and full-stack developer. I build tools that let people check the result for themselves. You can crash a worker in Deadletter or trace an answer in Footnote back to the exact line in your document.
+## About me
 
-I'm open to freelance work on **web apps, API integrations and workflow automation**. [Tell me what you're building →](mailto:Kavyanshsngh@gmail.com)
+I'm **Kavyansh Singh**, a BTech computer science student and full-stack developer. I build web apps, developer tools and automation. I also contribute to open source, from fixing memory errors in **libgeotiff** to improving how **radare2** reads debugging information.
 
-## Try my projects
+**Open to freelance work** on API integrations, workflow automation and web applications.
 
 <p align="center">
-<a href="https://kaz004.github.io/footnote-rag/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-footnote-rag-dark.png"><img width="31%" src="assets/demos/demo-footnote-rag-light.png" alt="Open the footnote-rag live demo: ask questions across documents"></picture></a>
-<a href="https://kaz004.github.io/deadletter-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-deadletter-agent-dark.png"><img width="31%" src="assets/demos/demo-deadletter-agent-light.png" alt="Open the deadletter-agent live demo: break it and watch it recover"></picture></a>
-<a href="https://lexipro.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-lexipro-dark.png"><img width="31%" src="assets/demos/demo-lexipro-light.png" alt="Open the LEXIPRO live demo: legal workspace for India"></picture></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
+</picture>
 </p>
 
-**[Footnote](https://github.com/kaz004/footnote-rag)** · Ask a question about a PDF, then follow the citation. Your documents stay in your browser. [Try it ↗](https://kaz004.github.io/footnote-rag/)
+## Featured projects
 
-**[Deadletter](https://github.com/kaz004/deadletter-agent)** · Send a webhook twice, interrupt the worker and see whether a task runs twice. [Run the demo ↗](https://kaz004.github.io/deadletter-agent/)
+<p align="center">
+<a href="https://github.com/kaz004/footnote-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/footnote-rag-dark.svg"><img width="410" src="assets/cards/footnote-rag-light.svg" alt="footnote-rag: ask questions across your own documents, with every sentence linked to its source"></picture></a>
+<a href="https://github.com/kaz004/deadletter-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/deadletter-agent-dark.svg"><img width="410" src="assets/cards/deadletter-agent-light.svg" alt="deadletter-agent: webhook automation with retries, human approval and crash recovery"></picture></a>
+<a href="https://github.com/kaz004/LEXIPRO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lexipro-dark.svg"><img width="410" src="assets/cards/lexipro-light.svg" alt="LEXIPRO: demo legal workspace for clients and lawyers in India"></picture></a>
+<a href="https://github.com/kaz004/panna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/panna-dark.svg"><img width="410" src="assets/cards/panna-light.svg" alt="panna: ask your PDFs in Hindi, English or Hinglish and see the exact page"></picture></a>
+<a href="https://github.com/kaz004/poof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/poof-dark.svg"><img width="410" src="assets/cards/poof-light.svg" alt="poof: webcam exit effects for video calls in Chrome and Edge"></picture></a>
+<a href="https://github.com/kaz004?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/more-dark.svg"><img width="410" src="assets/cards/more-light.svg" alt="More projects: view all repositories"></picture></a>
+</p>
 
-**[LEXIPRO](https://github.com/kaz004/LEXIPRO)** · Explore a sample legal case and compare offers from lawyers in India. [Explore the prototype ↗](https://lexipro.vercel.app)
+## Live demos
 
-**[ChainOps](https://github.com/kaz004/ChainOps)** · Follow a simulated service incident from the first alert to a recovery decision. [Watch the walkthrough ↗](https://github.com/kaz004/ChainOps/blob/main/assets/readme/chainops-walkthrough.webm)
+<p align="center">
+<a href="https://kaz004.github.io/footnote-rag/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-footnote-rag-dark.png"><img width="270" src="assets/demos/demo-footnote-rag-light.png" alt="Open the footnote-rag live demo: ask questions across documents"></picture></a>
+<a href="https://kaz004.github.io/deadletter-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-deadletter-agent-dark.png"><img width="270" src="assets/demos/demo-deadletter-agent-light.png" alt="Open the deadletter-agent live demo: break it and watch it recover"></picture></a>
+<a href="https://lexipro.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-lexipro-dark.png"><img width="270" src="assets/demos/demo-lexipro-light.png" alt="Open the LEXIPRO live demo: legal workspace for India"></picture></a>
+</p>
 
-<details>
-<summary>More projects · multilingual PDF search and camera effects</summary>
-
-- [Panna](https://github.com/kaz004/panna) answers PDF questions in Hindi, English and Hinglish with page references.
-- [Poof](https://github.com/kaz004/poof) adds webcam exit effects to video calls in Chrome and Edge.
-
-</details>
+**ChainOps** · Follow a simulated service incident from alert to recovery. [Watch the walkthrough](https://github.com/kaz004/ChainOps/blob/main/assets/readme/chainops-walkthrough.webm) · [Source](https://github.com/kaz004/ChainOps)
 
 ## Open source
 
@@ -96,12 +102,7 @@ Here are three of my merged contributions.
 
 **Reliability** · My next step for ChainOps is to simulate a checkout that succeeds before the response times out, then show how to prevent a retry from charging twice.
 
-## Languages and tools
-
-I use **TypeScript, JavaScript and Python** for web apps and automation, and contribute to **C** projects including radare2 and libgeotiff.
-
-<details>
-<summary>Full stack · languages, frameworks, infrastructure and testing</summary>
+## Tech stack
 
 <table>
 <tr>
@@ -138,36 +139,19 @@ I use **TypeScript, JavaScript and Python** for web apps and automation, and con
 </tr>
 </table>
 
-</details>
-
 ## GitHub activity
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
-</picture>
-</p>
-
-<details>
-<summary>Contribution art, streak and 3D calendar</summary>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
-  <img width="100%" src="assets/singularity-hero-light.svg" alt="Kavyansh Singh, full stack developer. A black hole drawn from a year of GitHub contributions, one particle per day.">
-</picture>
-</p>
 
 <p align="center"><img src="assets/streak.svg" alt="Total contributions, current streak and longest streak"></p>
 
+<details>
+<summary>View the year in 3D</summary>
+<br>
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
   <img width="100%" src="profile-3d-contrib/profile-green.svg" alt="3D graph of my contributions over the last year">
 </picture>
 </p>
-
 </details>
 
 <p align="center">

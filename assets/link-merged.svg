@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 52" width="216" height="52">
+  <rect x="1" y="1" width="214" height="50" rx="12" fill="#171412" stroke="#b88b54" stroke-width="2"/>
+  <g fill="#f5d4a5">
+    <path d="M30 20v12m0-12q2 8 11 8 M30 14a3 3 0 1 1-.01 0 M30 32a3 3 0 1 1-.01 0 M44 25a3 3 0 1 1-.01 0" fill="none" stroke="#efbf81" stroke-width="2" stroke-linejoin="round"/>
+    <text x="62" y="33" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Merged PRs</text>
+  </g>
+</svg>
