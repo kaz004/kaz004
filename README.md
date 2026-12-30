@@ -84,11 +84,38 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 ## Tech stack
 
 <table>
-<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=js,ts,python,cpp,bash" height="40" alt="Languages: js, ts, python, cpp, bash"></td></tr>
-<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,next,tailwind,bootstrap,html,css" height="40" alt="Frontend: react, next, tailwind, bootstrap, html, css"></td></tr>
-<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" height="40" alt="Backend: nodejs, express, mongodb, mysql"></td></tr>
-<tr><td><b>DevOps</b></td><td><img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,ansible,linux" height="40" alt="DevOps: docker, kubernetes, jenkins, terraform, ansible, linux"></td></tr>
-<tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma" height="40" alt="Tools: git, github, postman, vscode, figma"></td></tr>
+<tr>
+  <th align="left">Languages</th>
+  <td><img src="https://skillicons.dev/icons?i=java,js,ts,python,cpp,bash" height="40" alt=""><br>Java · JavaScript · TypeScript · Python · C++ · Bash</td>
+</tr>
+<tr>
+  <th align="left">Frontend</th>
+  <td><img src="https://skillicons.dev/icons?i=react,next,tailwind,bootstrap,html,css" height="40" alt=""><br>React · Next.js · Tailwind CSS · Bootstrap · HTML · CSS</td>
+</tr>
+<tr>
+  <th align="left">Backend &amp; APIs</th>
+  <td><img src="https://skillicons.dev/icons?i=spring,nodejs,express,graphql" height="40" alt=""><br>Spring Boot · Node.js · Express · GraphQL · OAuth 2.0 · JWT</td>
+</tr>
+<tr>
+  <th align="left">Data &amp; messaging</th>
+  <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,kafka,rabbitmq" height="40" alt=""><br>MySQL · PostgreSQL · MongoDB · Redis · Apache Kafka · RabbitMQ</td>
+</tr>
+<tr>
+  <th align="left">Cloud &amp; DevOps</th>
+  <td><img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,jenkins,terraform,ansible" height="40" alt=""><br>AWS · GCP · Azure · Docker · Kubernetes · Jenkins · Terraform · Ansible</td>
+</tr>
+<tr>
+  <th align="left">Infrastructure &amp; monitoring</th>
+  <td><img src="https://skillicons.dev/icons?i=linux,nginx,prometheus,grafana" height="40" alt=""><br>Linux · Nginx · Prometheus · Grafana</td>
+</tr>
+<tr>
+  <th align="left">Testing</th>
+  <td><img src="https://skillicons.dev/icons?i=jest,cypress" height="40" alt=""><br>Jest · JUnit · Cypress</td>
+</tr>
+<tr>
+  <th align="left">Developer tools</th>
+  <td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma" height="40" alt=""><br>Git · GitHub · Postman · VS Code · Figma</td>
+</tr>
 </table>
 
 ## GitHub activity
