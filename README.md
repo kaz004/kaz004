@@ -1,47 +1,54 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
-  <img width="100%" src="assets/singularity-hero-light.svg" alt="Kavyansh Singh, full stack developer. A black hole drawn from a year of GitHub contributions, one particle per day.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-dark.svg">
+  <img width="100%" src="assets/horizon-light.svg" alt="Kavyansh Singh (@kaz004) · Full-stack developer working on automation, developer tools and applied AI">
 </picture>
 </p>
 
 <p align="center">
-<a href="mailto:Kavyanshsngh@gmail.com"><img src="https://img.shields.io/badge/Email-Kavyanshsngh%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=3fb950" alt="Email Kavyanshsngh@gmail.com"></a>
-<a href="https://github.com/kaz004?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20all-1f2937?style=flat-square&logo=github&logoColor=3fb950" alt="View all projects"></a>
-<img src="https://komarev.com/ghpvc/?username=kaz004&label=Profile%20views&color=1f2937&style=flat-square" alt="Profile views">
+  <a href="mailto:Kavyanshsngh@gmail.com"><strong>Work with me</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/kaz004?tab=repositories">Repositories</a> &nbsp; · &nbsp;
+  <a href="https://github.com/search?q=author%3Akaz004+is%3Apr+is%3Amerged&amp;type=pullrequests">Merged PRs</a>
 </p>
 
-## About me
+I'm **Kavyansh Singh**, a BTech computer science student and full-stack developer. I build tools that let people check the result for themselves. You can crash a worker in Deadletter or trace an answer in Footnote back to the exact line in your document.
 
-I am a BTech Computer Science student and full stack developer. I build web apps, backend APIs and automation, and I contribute fixes to open source projects. I care about software that is simple to understand, well documented and ready to deploy.
+I'm open to freelance work on **web apps, API integrations and workflow automation**. [Tell me what you're building →](mailto:Kavyanshsngh@gmail.com)
+
+## Try my projects
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
-</picture>
+<a href="https://kaz004.github.io/footnote-rag/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-footnote-rag-dark.png"><img width="31%" src="assets/demos/demo-footnote-rag-light.png" alt="Open the footnote-rag live demo: ask questions across documents"></picture></a>
+<a href="https://kaz004.github.io/deadletter-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-deadletter-agent-dark.png"><img width="31%" src="assets/demos/demo-deadletter-agent-light.png" alt="Open the deadletter-agent live demo: break it and watch it recover"></picture></a>
+<a href="https://lexipro.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-lexipro-dark.png"><img width="31%" src="assets/demos/demo-lexipro-light.png" alt="Open the LEXIPRO live demo: legal workspace for India"></picture></a>
 </p>
 
-## Featured projects
+**[Footnote](https://github.com/kaz004/footnote-rag)** · Ask a question about a PDF, then follow the citation. Your documents stay in your browser. [Try it ↗](https://kaz004.github.io/footnote-rag/)
 
-<p align="center">
-<a href="https://github.com/kaz004/footnote-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/footnote-rag-dark.svg"><img width="410" src="assets/cards/footnote-rag-light.svg" alt="footnote-rag: ask questions across your own documents, with every sentence linked to its source"></picture></a>
-<a href="https://github.com/kaz004/deadletter-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/deadletter-agent-dark.svg"><img width="410" src="assets/cards/deadletter-agent-light.svg" alt="deadletter-agent: webhook automation with retries, human approval and crash recovery"></picture></a>
-<a href="https://github.com/kaz004/LEXIPRO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lexipro-dark.svg"><img width="410" src="assets/cards/lexipro-light.svg" alt="LEXIPRO: demo legal workspace for clients and lawyers in India"></picture></a>
-<a href="https://github.com/kaz004/panna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/panna-dark.svg"><img width="410" src="assets/cards/panna-light.svg" alt="panna: ask your PDFs in Hindi, English or Hinglish and see the exact page"></picture></a>
-<a href="https://github.com/kaz004/poof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/poof-dark.svg"><img width="410" src="assets/cards/poof-light.svg" alt="poof: webcam exit effects for video calls in Chrome and Edge"></picture></a>
-<a href="https://github.com/kaz004?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/more-dark.svg"><img width="410" src="assets/cards/more-light.svg" alt="More projects: view all repositories"></picture></a>
-</p>
+**[Deadletter](https://github.com/kaz004/deadletter-agent)** · Send a webhook twice, interrupt the worker and see whether a task runs twice. [Run the demo ↗](https://kaz004.github.io/deadletter-agent/)
 
-## Live demos
+**[LEXIPRO](https://github.com/kaz004/LEXIPRO)** · Explore a sample legal case and compare offers from lawyers in India. [Explore the prototype ↗](https://lexipro.vercel.app)
 
-<p align="center">
-<a href="https://kaz004.github.io/footnote-rag/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-footnote-rag-dark.png"><img width="270" src="assets/demos/demo-footnote-rag-light.png" alt="Open the footnote-rag live demo: ask questions across documents"></picture></a>
-<a href="https://kaz004.github.io/deadletter-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-deadletter-agent-dark.png"><img width="270" src="assets/demos/demo-deadletter-agent-light.png" alt="Open the deadletter-agent live demo: break it and watch it recover"></picture></a>
-<a href="https://lexipro.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demos/demo-lexipro-dark.png"><img width="270" src="assets/demos/demo-lexipro-light.png" alt="Open the LEXIPRO live demo: legal workspace for India"></picture></a>
-</p>
+**[ChainOps](https://github.com/kaz004/ChainOps)** · Follow a simulated service incident from the first alert to a recovery decision. [Watch the walkthrough ↗](https://github.com/kaz004/ChainOps/blob/main/assets/readme/chainops-walkthrough.webm)
 
-## Open source contributions
+<details>
+<summary>More projects · multilingual PDF search and camera effects</summary>
+
+- [Panna](https://github.com/kaz004/panna) answers PDF questions in Hindi, English and Hinglish with page references.
+- [Poof](https://github.com/kaz004/poof) adds webcam exit effects to video calls in Chrome and Edge.
+
+</details>
+
+## Open source
+
+Here are three of my merged contributions.
+
+- **[radare2 #28035](https://github.com/radareorg/radare2/pull/28035)** — Emit DWARF symbol string offsets in a single pass.
+- **[OSGeo libgeotiff #158](https://github.com/OSGeo/libgeotiff/pull/158)** — Fix out-of-bounds memory access and a double free in GeoKey handling.
+- **[Voxwire #96](https://github.com/AnjalLLL/voxwire/pull/96)** — Release recording URLs when switching calls.
+
+<details>
+<summary>All merged and open pull requests · updated automatically</summary>
 
 <!-- open-source:start -->
 ### Merged (19)
@@ -81,7 +88,20 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 | **Shopify CLI** | Stops false type warnings in `app dev` | [![#9326 open](https://img.shields.io/badge/%239326-open-2da44e?style=flat-square)](https://github.com/Shopify/cli/pull/9326) |
 <!-- open-source:end -->
 
-## Tech stack
+</details>
+
+## What I'm exploring
+
+**Agent permissions** · How can a reviewer see which actions an AI agent gains or loses when a policy changes? I'm planning an offline comparison tool called **AegisShell**.
+
+**Reliability** · My next step for ChainOps is to simulate a checkout that succeeds before the response times out, then show how to prevent a retry from charging twice.
+
+## Languages and tools
+
+I use **TypeScript, JavaScript and Python** for web apps and automation, and contribute to **C** projects including radare2 and libgeotiff.
+
+<details>
+<summary>Full stack · languages, frameworks, infrastructure and testing</summary>
 
 <table>
 <tr>
@@ -118,19 +138,36 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 </tr>
 </table>
 
+</details>
+
 ## GitHub activity
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
+</picture>
+</p>
+
+<details>
+<summary>Contribution art, streak and 3D calendar</summary>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
+  <img width="100%" src="assets/singularity-hero-light.svg" alt="Kavyansh Singh, full stack developer. A black hole drawn from a year of GitHub contributions, one particle per day.">
+</picture>
+</p>
 
 <p align="center"><img src="assets/streak.svg" alt="Total contributions, current streak and longest streak"></p>
 
-<details>
-<summary>View the year in 3D</summary>
-<br>
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
   <img width="100%" src="profile-3d-contrib/profile-green.svg" alt="3D graph of my contributions over the last year">
 </picture>
 </p>
+
 </details>
 
 <p align="center">
