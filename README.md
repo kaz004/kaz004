@@ -86,11 +86,11 @@ I am a BTech Computer Science student and full stack developer. I build web apps
 <table>
 <tr>
   <th align="left">Languages</th>
-  <td><img src="https://skillicons.dev/icons?i=java,js,ts,python,cpp,bash" height="40" alt=""><br>Java · JavaScript · TypeScript · Python · C++ · Bash</td>
+  <td><img src="https://skillicons.dev/icons?i=java,js,ts,python,go,dart,cpp,bash" height="40" alt=""><br>Java · JavaScript · TypeScript · Python · Go · Dart · C++ · Bash</td>
 </tr>
 <tr>
-  <th align="left">Frontend</th>
-  <td><img src="https://skillicons.dev/icons?i=react,next,tailwind,bootstrap,html,css" height="40" alt=""><br>React · Next.js · Tailwind CSS · Bootstrap · HTML · CSS</td>
+  <th align="left">Frontend &amp; mobile</th>
+  <td><img src="https://skillicons.dev/icons?i=react,next,flutter,tailwind,bootstrap,html,css" height="40" alt=""><br>React · Next.js · Flutter · Tailwind CSS · Bootstrap · HTML · CSS</td>
 </tr>
 <tr>
   <th align="left">Backend &amp; APIs</th>
