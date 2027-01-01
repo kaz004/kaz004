@@ -48,7 +48,7 @@ I'm **Kavyansh Singh**, a BTech computer science student and full-stack develope
 ## Open source contributions
 
 <!-- open-source:start -->
-<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: 19 merged PRs across 10 projects and 7 open PRs">
+<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: 19 merged PRs across 10 projects and 13 open PRs">
 
 ### Merged (19)
 
@@ -74,10 +74,16 @@ I'm **Kavyansh Singh**, a BTech computer science student and full-stack develope
 | **Deskcomm&#8203;CRM** | Makes filter labels take you to their field | <a href="https://github.com/melgarafael/DeskcommCRM/pull/7108"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-7108.svg"><img src="assets/pr-badges/merged-7108.svg" alt="#7108 merged"></picture></a> |
 | **Turant&#8203;Care** | Repairs sign-in settings and user profiles | <a href="https://github.com/workharsh4u-tech/TurantCare/pull/1"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-1.svg"><img src="assets/pr-badges/merged-1.svg" alt="#1 merged"></picture></a> |
 
-### Open pull requests (7)
+### Open pull requests (13)
 
 | Project | Contribution | PR&nbsp;link |
 |:--|:--|:--:|
+| **SOS_System-of-Support** | Show offline status in the resource hub header | <a href="https://github.com/nishtha-agarwal-211/SOS_System-of-Support/pull/127"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-127.svg"><img src="assets/pr-badges/open-127.svg" alt="#127 open"></picture></a> |
+| **devfabric** | Configure the source length limit at startup | <a href="https://github.com/deepikagandla7456/devfabric/pull/157"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-157.svg"><img src="assets/pr-badges/open-157.svg" alt="#157 open"></picture></a> |
+| **Break&#8203;Lab** | Cover a second removal at zero after reloading a mixed cart | <a href="https://github.com/d1vyom/BreakLab/pull/316"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-316.svg"><img src="assets/pr-badges/open-316.svg" alt="#316 open"></picture></a> |
+| **Repo&#8203;Pilot** | Reuse open regression issues by PR and deployment target | <a href="https://github.com/Srusti118/RepoPilot/pull/88"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-88.svg"><img src="assets/pr-badges/open-88.svg" alt="#88 open"></picture></a> |
+| **kaagazkit** | Search paper names and notes and prioritize guide titles | <a href="https://github.com/Yagnik-Trivedi/kaagazkit/pull/24"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-24.svg"><img src="assets/pr-badges/open-24.svg" alt="#24 open"></picture></a> |
+| **Node&#8203;Flow** | Add an accessible SVG sparkline for simulation metrics | <a href="https://github.com/MeridionLabs/NodeFlow/pull/45"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-45.svg"><img src="assets/pr-badges/open-45.svg" alt="#45 open"></picture></a> |
 | **Scrum Helper (FOSSASIA)** | Restore Auto Labeler for fork PRs and update file rules for v5 | <a href="https://github.com/fossasia/scrum_helper/pull/1078"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-1078.svg"><img src="assets/pr-badges/open-1078.svg" alt="#1078 open"></picture></a> |
 | **volesti (Geom&#8203;Scale)** | Samples random shapes from the correct distribution | <a href="https://github.com/GeomScale/volesti/pull/551"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-551.svg"><img src="assets/pr-badges/open-551.svg" alt="#551 open"></picture></a> |
 | **shapelib (OSGeo)** | Stops a widened column from making a table unreadable | <a href="https://github.com/OSGeo/shapelib/pull/203"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-203.svg"><img src="assets/pr-badges/open-203.svg" alt="#203 open"></picture></a> |
