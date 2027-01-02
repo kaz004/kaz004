@@ -48,12 +48,14 @@ I'm **Kavyansh Singh**, a BTech computer science student and full-stack develope
 ## Open source contributions
 
 <!-- open-source:start -->
-<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: 27 merged PRs across 18 projects and 13 open PRs">
+<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: 29 merged PRs across 20 projects and 14 open PRs">
 
-### Merged (27)
+### Merged (29)
 
 | Project | Contribution | PR&nbsp;link |
 |:--|:--|:--:|
+| **crushml-rs** | Add --quiet and --no-browser to crushml run | <a href="https://github.com/yashmehla/crushml-rs/pull/104"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-104.svg"><img src="assets/pr-badges/merged-104.svg" alt="#104 merged"></picture></a> |
+| **Anvil** | Clone datasets with independent examples and preserved references | <a href="https://github.com/nishanroy561/Anvil/pull/224"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-224.svg"><img src="assets/pr-badges/merged-224.svg" alt="#224 merged"></picture></a> |
 | **whynot** | Add whynot show NAME to inspect a recording without running it | <a href="https://github.com/thecodeworm/whynot/pull/183"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-183.svg"><img src="assets/pr-badges/merged-183.svg" alt="#183 merged"></picture></a> |
 | **Accord&#8203;Rail** | Document health and readiness in OpenAPI 3.1 | <a href="https://github.com/Raizeo/AccordRail/pull/55"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-55.svg"><img src="assets/pr-badges/merged-55.svg" alt="#55 merged"></picture></a> |
 | **devfabric** | Configure the source length limit at startup | <a href="https://github.com/deepikagandla7456/devfabric/pull/157"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-157.svg"><img src="assets/pr-badges/merged-157.svg" alt="#157 merged"></picture></a> |
@@ -82,12 +84,13 @@ I'm **Kavyansh Singh**, a BTech computer science student and full-stack develope
 | **Deskcomm&#8203;CRM** | Makes filter labels take you to their field | <a href="https://github.com/melgarafael/DeskcommCRM/pull/7108"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-7108.svg"><img src="assets/pr-badges/merged-7108.svg" alt="#7108 merged"></picture></a> |
 | **Turant&#8203;Care** | Repairs sign-in settings and user profiles | <a href="https://github.com/workharsh4u-tech/TurantCare/pull/1"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-1.svg"><img src="assets/pr-badges/merged-1.svg" alt="#1 merged"></picture></a> |
 
-### Open pull requests (13)
+### Open pull requests (14)
 
 | Project | Contribution | PR&nbsp;link |
 |:--|:--|:--:|
+| **Mumbai_commute-disruptio&#8203;n** | Localize offline, retry and error recovery states in English, Hindi and Marathi | <a href="https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/298"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-298.svg"><img src="assets/pr-badges/open-298.svg" alt="#298 open"></picture></a> |
+| **Relay&#8203;Grid** | Preserve event filters and pagination in shareable URLs | <a href="https://github.com/Raizeo/RelayGrid/pull/238"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-238.svg"><img src="assets/pr-badges/open-238.svg" alt="#238 open"></picture></a> |
 | **bazel-common** | Preserve legitimate tilde-suffixed entries when merging JAR files | <a href="https://github.com/google/bazel-common/pull/303"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-303.svg"><img src="assets/pr-badges/open-303.svg" alt="#303 open"></picture></a> |
-| **Anvil** | Clone datasets with independent examples and preserved references | <a href="https://github.com/nishanroy561/Anvil/pull/224"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-224.svg"><img src="assets/pr-badges/open-224.svg" alt="#224 open"></picture></a> |
 | **kamkontro&#8203;ller** | Validate --auto mode and duration before starting capture | <a href="https://github.com/nxn0/kamkontroller/pull/86"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-86.svg"><img src="assets/pr-badges/open-86.svg" alt="#86 open"></picture></a> |
 | **no-thanks-ai** | Add Reddit and explain how to skip Ask in web search | <a href="https://github.com/Viranshul-P/no-thanks-ai/pull/35"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-35.svg"><img src="assets/pr-badges/open-35.svg" alt="#35 open"></picture></a> |
 | **SOS_System-of-Support** | Show offline status in the resource hub header | <a href="https://github.com/nishtha-agarwal-211/SOS_System-of-Support/pull/127"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-127.svg"><img src="assets/pr-badges/open-127.svg" alt="#127 open"></picture></a> |

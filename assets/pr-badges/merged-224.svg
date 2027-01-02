@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="131" height="26" viewBox="0 0 131 26">
+<rect width="131" height="26" rx="6" fill="#7441bc"/>
+<path fill="#30343e" d="M6 0H61V26H6Q0 26 0 20V6Q0 0 6 0Z"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14" fill="#fff" text-anchor="middle">
+<text x="30.5" y="18">#224</text><text x="96" y="18">merged</text>
+</g></svg>
