@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 352" width="1200" height="352" role="img" aria-labelledby="title">
-<title id="title">Open source · 26 merged pull requests across 17 projects · 10 open</title>
+<title id="title">Open source · 27 merged pull requests across 18 projects · 13 open</title>
 <style>
 @media (prefers-reduced-motion:no-preference) {
   .lake { animation: shimmer 6s ease-in-out infinite alternate }
@@ -38,7 +38,7 @@
 <g font-family="Arial,Helvetica,sans-serif">
 <text x="56" y="118" font-weight="bold" font-size="75" letter-spacing="-2" fill="#fff4e5">Pull requests</text>
 <path d="M61 157h498" stroke="#f7c993" stroke-opacity=".45"/>
-<text x="60" y="238" font-size="64" font-weight="bold" fill="#ffce8c">26</text><text x="60" y="278" font-weight="bold" font-size="20" letter-spacing="2.5" fill="#ffead4">MERGED PRs</text>
-<text x="270" y="238" font-size="64" font-weight="bold" fill="#ffce8c">17</text><text x="270" y="278" font-weight="bold" font-size="20" letter-spacing="2.5" fill="#ffead4">PROJECTS</text>
-<text x="465" y="238" font-size="64" font-weight="bold" fill="#ffce8c">10</text><text x="465" y="278" font-weight="bold" font-size="20" letter-spacing="2.5" fill="#ffead4">OPEN PRs</text>
+<text x="60" y="238" font-size="64" font-weight="bold" fill="#ffce8c">27</text><text x="60" y="278" font-weight="bold" font-size="20" letter-spacing="2.5" fill="#ffead4">MERGED PRs</text>
+<text x="270" y="238" font-size="64" font-weight="bold" fill="#ffce8c">18</text><text x="270" y="278" font-weight="bold" font-size="20" letter-spacing="2.5" fill="#ffead4">PROJECTS</text>
+<text x="465" y="238" font-size="64" font-weight="bold" fill="#ffce8c">13</text><text x="465" y="278" font-weight="bold" font-size="20" letter-spacing="2.5" fill="#ffead4">OPEN PRs</text>
 </g></g></svg>

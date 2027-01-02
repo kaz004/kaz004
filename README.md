@@ -48,12 +48,13 @@ I'm **Kavyansh Singh**, a BTech computer science student and full-stack develope
 ## Open source contributions
 
 <!-- open-source:start -->
-<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: 26 merged PRs across 17 projects and 10 open PRs">
+<img width="100%" src="assets/singularity-sunset.svg" alt="Open source: 27 merged PRs across 18 projects and 13 open PRs">
 
-### Merged (26)
+### Merged (27)
 
 | Project | Contribution | PR&nbsp;link |
 |:--|:--|:--:|
+| **whynot** | Add whynot show NAME to inspect a recording without running it | <a href="https://github.com/thecodeworm/whynot/pull/183"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-183.svg"><img src="assets/pr-badges/merged-183.svg" alt="#183 merged"></picture></a> |
 | **Accord&#8203;Rail** | Document health and readiness in OpenAPI 3.1 | <a href="https://github.com/Raizeo/AccordRail/pull/55"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-55.svg"><img src="assets/pr-badges/merged-55.svg" alt="#55 merged"></picture></a> |
 | **devfabric** | Configure the source length limit at startup | <a href="https://github.com/deepikagandla7456/devfabric/pull/157"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-157.svg"><img src="assets/pr-badges/merged-157.svg" alt="#157 merged"></picture></a> |
 | **Node&#8203;Flow** | Add an accessible SVG sparkline for simulation metrics | <a href="https://github.com/MeridionLabs/NodeFlow/pull/45"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-45.svg"><img src="assets/pr-badges/merged-45.svg" alt="#45 merged"></picture></a> |
@@ -81,10 +82,13 @@ I'm **Kavyansh Singh**, a BTech computer science student and full-stack develope
 | **Deskcomm&#8203;CRM** | Makes filter labels take you to their field | <a href="https://github.com/melgarafael/DeskcommCRM/pull/7108"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-7108.svg"><img src="assets/pr-badges/merged-7108.svg" alt="#7108 merged"></picture></a> |
 | **Turant&#8203;Care** | Repairs sign-in settings and user profiles | <a href="https://github.com/workharsh4u-tech/TurantCare/pull/1"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-merged-1.svg"><img src="assets/pr-badges/merged-1.svg" alt="#1 merged"></picture></a> |
 
-### Open pull requests (10)
+### Open pull requests (13)
 
 | Project | Contribution | PR&nbsp;link |
 |:--|:--|:--:|
+| **bazel-common** | Preserve legitimate tilde-suffixed entries when merging JAR files | <a href="https://github.com/google/bazel-common/pull/303"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-303.svg"><img src="assets/pr-badges/open-303.svg" alt="#303 open"></picture></a> |
+| **Anvil** | Clone datasets with independent examples and preserved references | <a href="https://github.com/nishanroy561/Anvil/pull/224"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-224.svg"><img src="assets/pr-badges/open-224.svg" alt="#224 open"></picture></a> |
+| **kamkontro&#8203;ller** | Validate --auto mode and duration before starting capture | <a href="https://github.com/nxn0/kamkontroller/pull/86"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-86.svg"><img src="assets/pr-badges/open-86.svg" alt="#86 open"></picture></a> |
 | **no-thanks-ai** | Add Reddit and explain how to skip Ask in web search | <a href="https://github.com/Viranshul-P/no-thanks-ai/pull/35"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-35.svg"><img src="assets/pr-badges/open-35.svg" alt="#35 open"></picture></a> |
 | **SOS_System-of-Support** | Show offline status in the resource hub header | <a href="https://github.com/nishtha-agarwal-211/SOS_System-of-Support/pull/127"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-127.svg"><img src="assets/pr-badges/open-127.svg" alt="#127 open"></picture></a> |
 | **Repo&#8203;Pilot** | Reuse open regression issues by PR and deployment target | <a href="https://github.com/Srusti118/RepoPilot/pull/88"><picture><source media="(max-width: 640px)" srcset="assets/pr-badges/small-open-88.svg"><img src="assets/pr-badges/open-88.svg" alt="#88 open"></picture></a> |
